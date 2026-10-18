@@ -43,6 +43,8 @@ module.exports = {
       '@erc3643org/erc-3643/contracts/registry/implementation/IdentityRegistry.sol',
       '@erc3643org/erc-3643/contracts/compliance/modular/ModularCompliance.sol',
       '@tokenysolutions/t-rex/contracts/compliance/modular/modules/TransferRestrictModule.sol',
+      '@tokenysolutions/t-rex/contracts/compliance/modular/modules/MaxBalanceModule.sol',
+      '@tokenysolutions/t-rex/contracts/compliance/modular/modules/SupplyLimitModule.sol',
       '@erc3643org/erc-3643/contracts/token/Token.sol',
       '@erc3643org/erc-3643/contracts/factory/TREXFactory.sol',
       '@erc3643org/erc-3643/contracts/proxy/TokenProxy.sol',

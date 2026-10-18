@@ -10,3 +10,10 @@
 - npx hardhat compile
 - npm install --save-dev hardhat-dependency-compiler
 - npx ts-node scripts/exportArtifacts.ts
+
+## How to use
+
+- Reference the path of you .sol file in hardhat.config.js
+- npx hardhat compile
+- node scripts/exportArtifacts.js
+- node scripts/generateAbiGen.js
